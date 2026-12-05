@@ -52,7 +52,7 @@ export default function DigitalMaterialTraceabilityPage() {
   return (
     <AppShell
       title="Ketertelusuran Material Digital"
-      subtitle="Siklus hidup 9 tahap & Paspor Material Digital untuk batch bio-karbon SCALECARB"
+      subtitle="Siklus hidup 9 tahap & Paspor Material Digital untuk batch bio-karbon SISIQ"
       statusText="Paspor Material QR"
     >
       {/* 9-Stage Lifecycle Stepper */}
@@ -60,7 +60,7 @@ export default function DigitalMaterialTraceabilityPage() {
         <header className="flex flex-wrap items-center justify-between gap-2">
           <div>
             <h2 className="font-headline text-lg font-semibold text-navy">
-              Siklus Hidup Material SCALECARB (Batch {activeTrace.batchId})
+              Siklus Hidup Material SISIQ (Batch {activeTrace.batchId})
             </h2>
             <p className="font-body text-xs text-light-on-surface-variant">
               Pelacakan ujung-ke-ujung dari pengumpulan limbah sisik ikan hingga pengujian material anoda

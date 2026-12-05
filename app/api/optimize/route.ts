@@ -41,7 +41,7 @@ export async function POST(req: NextRequest) {
       objectives: string[];
     };
 
-    const prompt = `Anda adalah mesin optimasi material ilmiah SCALECARB AI untuk sintesis anoda bio-karbon grafitik berbahan limbah sisik ikan.
+    const prompt = `Anda adalah mesin optimasi material ilmiah SISIQ untuk sintesis anoda bio-karbon grafitik berbahan limbah sisik ikan.
 
 Parameter masukan peneliti:
 - Suhu target awal: ${tempC}°C (rentang studi: 700–1200°C)

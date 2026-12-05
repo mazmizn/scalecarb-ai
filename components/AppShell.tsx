@@ -101,7 +101,7 @@ export function AppShell({
             </div>
             <div className="flex flex-col min-w-0">
               <span className="font-headline text-base font-semibold text-on-navy tracking-tight whitespace-nowrap">
-                SCALECARB AI
+                SISIQ
               </span>
               <span className="font-label text-[11px] font-semibold text-light-inverse-primary whitespace-nowrap">
                 Bio-Carbon Intelligence
@@ -179,7 +179,7 @@ export function AppShell({
             <div className="flex flex-col gap-6">
               <div className="flex items-center justify-between">
                 <span className="font-headline text-base font-semibold text-on-navy">
-                  SCALECARB AI
+                  SISIQ
                 </span>
                 <button
                   type="button"

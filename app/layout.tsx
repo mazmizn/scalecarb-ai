@@ -22,18 +22,18 @@ const spaceMono = Space_Mono({
 });
 
 export const metadata: Metadata = {
-  title: 'SCALECARB AI — Bio-Carbon Intelligence',
+  title: 'SISIQ — Bio-Carbon Intelligence',
   description:
     'Platform riset dan optimasi proses anoda bio-karbon berbasis limbah sisik ikan dengan kecerdasan buatan, prediksi kualitas material, pemantauan batch, dan ketertelusuran digital.',
   openGraph: {
-    title: 'SCALECARB AI — Bio-Carbon Intelligence',
+    title: 'SISIQ — Bio-Carbon Intelligence',
     description:
       'Platform riset dan optimasi proses anoda bio-karbon berbasis limbah sisik ikan dengan kecerdasan buatan, prediksi kualitas material, pemantauan batch, dan ketertelusuran digital.',
     type: 'website',
   },
   twitter: {
     card: 'summary_large_image',
-    title: 'SCALECARB AI — Bio-Carbon Intelligence',
+    title: 'SISIQ — Bio-Carbon Intelligence',
     description:
       'Platform riset dan optimasi proses anoda bio-karbon berbasis limbah sisik ikan dengan kecerdasan buatan.',
   },

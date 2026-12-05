@@ -1,5 +1,5 @@
 
-name: Deploy SCALECARB AI to GitHub Pages
+name: Deploy SISIQ AI to GitHub Pages
 
 on:
   push:
