@@ -2,8 +2,8 @@ import type { NextConfig } from "next";
 
 const nextConfig: NextConfig = {
   output: "export",
-  basePath: "/scalecarb-ai",
-  assetPrefix: "/scalecarb-ai/",
+  basePath: "/sisiq",
+  assetPrefix: "/sisiq/",
   images: {
     unoptimized: true,
   },
