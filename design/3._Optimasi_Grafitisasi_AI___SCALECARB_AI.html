@@ -1,0 +1,466 @@
+<!DOCTYPE html><html lang="id"><head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Optimasi Grafitisasi AI — SCALECARB AI</title>
+  <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+  <script id="tailwind-config" data-stitch-original-src="6da5ece271f48ade===../../tailwind.config.js">/** @type {import('tailwindcss').Config} */
+globalThis.tailwind = globalThis.tailwind || {};
+globalThis.tailwind.config = {
+  darkMode: 'class',
+  theme: {
+    extend: {
+      colors: {
+        'navy': '#0F2942',
+        'on-navy': '#FFFFFF',
+        'navy-muted': '#1E3A5F',
+        'success': '#15803D',
+        'on-success': '#FFFFFF',
+        'success-container': '#DCFCE7',
+        'on-success-container': '#14532D',
+        'warning': '#B45309',
+        'on-warning': '#FFFFFF',
+        'warning-container': '#FEF3C7',
+        'on-warning-container': '#78350F',
+        'light-primary': '#14532D',
+        'light-on-primary': '#FFFFFF',
+        'light-primary-container': '#DCFCE7',
+        'light-on-primary-container': '#00391A',
+        'light-secondary': '#0F2942',
+        'light-on-secondary': '#FFFFFF',
+        'light-secondary-container': '#E0ECF8',
+        'light-on-secondary-container': '#0F2942',
+        'light-tertiary': '#2E6A41',
+        'light-on-tertiary': '#FFFFFF',
+        'light-tertiary-container': '#E6F4EA',
+        'light-on-tertiary-container': '#00210D',
+        'light-error': '#BA1A1A',
+        'light-on-error': '#FFFFFF',
+        'light-error-container': '#FFDAD6',
+        'light-on-error-container': '#93000A',
+        'light-background': '#F5F7F5',
+        'light-on-background': '#111827',
+        'light-surface': '#FFFFFF',
+        'light-surface-dim': '#E5E7EB',
+        'light-surface-bright': '#FFFFFF',
+        'light-surface-container-lowest': '#FFFFFF',
+        'light-surface-container-low': '#F8FAF8',
+        'light-surface-container': '#F1F4F1',
+        'light-surface-container-high': '#E8ECE8',
+        'light-surface-container-highest': '#DCE2DC',
+        'light-on-surface': '#111827',
+        'light-surface-variant': '#E2E8F0',
+        'light-on-surface-variant': '#475569',
+        'light-outline': '#64748B',
+        'light-outline-variant': '#CBD5E1',
+        'light-inverse-surface': '#0F2942',
+        'light-inverse-on-surface': '#F8FAFC',
+        'light-inverse-primary': '#86EFAC',
+      },
+      borderRadius: {
+        'sm': '6px',
+        'DEFAULT': '8px',
+        'md': '12px',
+        'lg': '16px',
+        'xl': '20px',
+        'full': '9999px',
+      },
+      spacing: {
+        'gutter-xs': '4px',
+        'gutter-sm': '8px',
+        'gutter-md': '16px',
+        'gutter-lg': '24px',
+        'gutter-xl': '32px',
+        'section': '32px',
+        'page-margin': '24px',
+      },
+      fontFamily: {
+        'display': ['"Space Grotesk"', 'sans-serif'],
+        'headline': ['"Space Grotesk"', 'sans-serif'],
+        'title': ['"Geist"', 'sans-serif'],
+        'body': ['"Geist"', 'sans-serif'],
+        'label': ['"Geist"', 'sans-serif'],
+        'mono': ['"Space Mono"', 'monospace'],
+      },
+      fontSize: {
+        'display-lg': ['36px', { lineHeight: '42px', letterSpacing: '-0.5px', fontWeight: '700' }],
+        'display-lg-mobile': ['28px', { lineHeight: '34px', letterSpacing: '-0.25px', fontWeight: '700' }],
+        'headline-lg': ['24px', { lineHeight: '32px', letterSpacing: '-0.25px', fontWeight: '700' }],
+        'headline-md': ['20px', { lineHeight: '28px', letterSpacing: '0px', fontWeight: '600' }],
+        'title-lg': ['18px', { lineHeight: '24px', letterSpacing: '0px', fontWeight: '600' }],
+        'title-md': ['16px', { lineHeight: '22px', letterSpacing: '0px', fontWeight: '600' }],
+        'body-lg': ['15px', { lineHeight: '22px', letterSpacing: '0px', fontWeight: '400' }],
+        'body-md': ['14px', { lineHeight: '20px', letterSpacing: '0px', fontWeight: '400' }],
+        'body-sm': ['12px', { lineHeight: '16px', letterSpacing: '0px', fontWeight: '400' }],
+        'label-lg': ['14px', { lineHeight: '20px', letterSpacing: '0px', fontWeight: '600' }],
+        'label-md': ['12px', { lineHeight: '16px', letterSpacing: '0.2px', fontWeight: '600' }],
+        'label-sm': ['11px', { lineHeight: '14px', letterSpacing: '0.3px', fontWeight: '600' }],
+        'mono-md': ['13px', { lineHeight: '18px', letterSpacing: '0px', fontWeight: '400' }],
+        'mono-sm': ['11px', { lineHeight: '16px', letterSpacing: '0px', fontWeight: '400' }],
+      },
+      transitionDuration: {
+        'state-change': '150ms',
+        'surface-enter': '250ms',
+        'surface-exit': '150ms',
+      },
+      transitionDelay: {
+        'state-change': '0ms',
+        'surface-enter': '0ms',
+        'surface-exit': '0ms',
+      },
+      transitionTimingFunction: {
+        'state-change': 'ease-out',
+        'surface-enter': 'cubic-bezier(0.2, 0, 0, 1)',
+        'surface-exit': 'cubic-bezier(0.3, 0, 1, 1)',
+      },
+    },
+  },
+};
+if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
+</script>
+  <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@500;600;700&amp;family=Geist:wght@400;500;600;700&amp;family=Space+Mono:wght@400;700&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=block" rel="stylesheet">
+  <style>.material-symbols-outlined, .material-symbols-rounded, .material-symbols-sharp, .material-icons { display: inline-block; width: 1em; height: 1em; line-height: 1 !important; box-sizing: content-box; overflow: hidden; white-space: nowrap; direction: ltr; vertical-align: middle; }</style>
+</head>
+<body class="bg-light-background text-light-on-background font-body antialiased">
+  <div class="min-h-screen flex bg-light-background">
+
+    <!-- Left Sidebar Navigation (Desktop) -->
+    <aside class="hidden lg:flex lg:flex-col w-64 shrink-0 bg-navy text-on-navy min-h-screen justify-between border-r border-navy-muted">
+      <div class="flex flex-col gap-gutter-lg p-gutter-md">
+        <a href="../dashboard-overview/DashboardOverview.html" class="flex items-center gap-gutter-sm px-2 py-2 rounded hover:bg-navy-muted transition-colors duration-state-change">
+          <div class="w-9 h-9 rounded bg-light-primary flex items-center justify-center shrink-0">
+            <svg width="22" height="22" viewBox="0 0 24 24" fill="none" aria-hidden="true">
+              <path d="M12 2L20 6.5V17.5L12 22L4 17.5V6.5L12 2Z" stroke="#FFFFFF" stroke-width="1.8" stroke-linejoin="round"></path>
+              <path d="M12 7C14.8 7 17 9.2 17 12C17 14.8 14.8 17 12 17C9.2 17 7 14.8 7 12" stroke="#86EFAC" stroke-width="1.8" stroke-linecap="round"></path>
+              <circle cx="12" cy="12" r="2" fill="#FFFFFF"></circle>
+            </svg>
+          </div>
+          <div class="flex flex-col">
+            <span data-design-text-token="title-md" class="font-headline text-title-md text-on-navy tracking-tight">SCALECARB AI</span>
+            <span data-design-text-token="label-sm" class="font-label text-label-sm text-light-inverse-primary">Bio-Carbon Intelligence</span>
+          </div>
+        </a>
+
+        <nav aria-label="Navigasi Utama" class="flex flex-col gap-1">
+          <a href="../dashboard-overview/DashboardOverview.html" class="flex items-center gap-gutter-sm px-3 py-2.5 rounded text-light-inverse-on-surface hover:bg-navy-muted transition-colors duration-state-change">
+            <span class="material-symbols-outlined text-title-lg" aria-hidden="true">dashboard</span>
+            <span data-design-text-token="label-lg" class="font-label text-label-lg">Ringkasan Dashboard</span>
+          </a>
+          <a href="../raw-material/RawMaterialIntelligence.html" class="flex items-center gap-gutter-sm px-3 py-2.5 rounded text-light-inverse-on-surface hover:bg-navy-muted transition-colors duration-state-change">
+            <span class="material-symbols-outlined text-title-lg" aria-hidden="true">biotech</span>
+            <span data-design-text-token="label-lg" class="font-label text-label-lg">Intelijen Bahan Baku</span>
+          </a>
+          <a href="../ai-optimization/AiGraphitizationOptimization.html" aria-current="page" class="flex items-center justify-between gap-gutter-xs px-3 py-2.5 rounded bg-light-primary text-light-on-primary transition-colors duration-state-change">
+            <span class="flex items-center gap-gutter-sm">
+              <span class="material-symbols-outlined text-title-lg" aria-hidden="true">auto_awesome</span>
+              <span data-design-text-token="label-lg" class="font-label text-label-lg">Optimasi Grafitisasi</span>
+            </span>
+            <span class="px-1.5 py-0.5 rounded bg-navy text-light-inverse-primary font-label text-label-sm">INTI</span>
+          </a>
+          <a href="../quality-prediction/MaterialQualityPrediction.html" class="flex items-center gap-gutter-sm px-3 py-2.5 rounded text-light-inverse-on-surface hover:bg-navy-muted transition-colors duration-state-change">
+            <span class="material-symbols-outlined text-title-lg" aria-hidden="true">analytics</span>
+            <span data-design-text-token="label-lg" class="font-label text-label-lg">Prediksi Kualitas</span>
+          </a>
+          <a href="../batch-monitoring/BatchQualityMonitoring.html" class="flex items-center gap-gutter-sm px-3 py-2.5 rounded text-light-inverse-on-surface hover:bg-navy-muted transition-colors duration-state-change">
+            <span class="material-symbols-outlined text-title-lg" aria-hidden="true">fact_check</span>
+            <span data-design-text-token="label-lg" class="font-label text-label-lg">Pemantauan Batch</span>
+          </a>
+          <a href="../material-traceability/DigitalMaterialTraceability.html" class="flex items-center gap-gutter-sm px-3 py-2.5 rounded text-light-inverse-on-surface hover:bg-navy-muted transition-colors duration-state-change">
+            <span class="material-symbols-outlined text-title-lg" aria-hidden="true">qr_code_2</span>
+            <span data-design-text-token="label-lg" class="font-label text-label-lg">Ketertelusuran Digital</span>
+          </a>
+        </nav>
+      </div>
+
+      <div class="p-gutter-md">
+        <div class="rounded bg-navy-muted p-3 flex flex-col gap-1 border border-light-outline">
+          <div class="flex items-center gap-1.5 text-light-inverse-primary">
+            <span class="material-symbols-outlined text-title-md" aria-hidden="true">science</span>
+            <span data-design-text-token="label-sm" class="font-label text-label-sm">Prototipe Riset Awal</span>
+          </div>
+          <p data-design-text-token="body-sm" class="font-body text-body-sm text-light-inverse-on-surface opacity-90">
+            Menggunakan data simulasi untuk validasi konsep anoda bio-karbon sisik ikan.
+          </p>
+        </div>
+      </div>
+    </aside>
+
+    <!-- Mobile Navigation Drawer -->
+    <div id="mobile-nav-drawer" class="fixed inset-0 z-40 hidden lg:hidden" role="dialog" aria-modal="true" aria-label="Menu Navigasi">
+      <div class="fixed inset-0 bg-navy opacity-50" onclick="toggleMobileNav()"></div>
+      <div class="relative w-64 max-w-full bg-navy text-on-navy min-h-screen p-gutter-md flex flex-col gap-gutter-lg z-50">
+        <div class="flex items-center justify-between">
+          <span class="font-headline text-title-md text-on-navy">SCALECARB AI</span>
+          <button type="button" onclick="toggleMobileNav()" aria-label="Tutup menu" class="p-1.5 rounded hover:bg-navy-muted">
+            <span class="material-symbols-outlined" aria-hidden="true">close</span>
+          </button>
+        </div>
+        <nav class="flex flex-col gap-1">
+          <a href="../dashboard-overview/DashboardOverview.html" class="px-3 py-2.5 rounded text-light-inverse-on-surface hover:bg-navy-muted font-label text-label-lg">Ringkasan Dashboard</a>
+          <a href="../raw-material/RawMaterialIntelligence.html" class="px-3 py-2.5 rounded text-light-inverse-on-surface hover:bg-navy-muted font-label text-label-lg">Intelijen Bahan Baku</a>
+          <a href="../ai-optimization/AiGraphitizationOptimization.html" class="px-3 py-2.5 rounded bg-light-primary text-light-on-primary font-label text-label-lg">Optimasi Grafitisasi</a>
+          <a href="../quality-prediction/MaterialQualityPrediction.html" class="px-3 py-2.5 rounded text-light-inverse-on-surface hover:bg-navy-muted font-label text-label-lg">Prediksi Kualitas</a>
+          <a href="../batch-monitoring/BatchQualityMonitoring.html" class="px-3 py-2.5 rounded text-light-inverse-on-surface hover:bg-navy-muted font-label text-label-lg">Pemantauan Batch</a>
+          <a href="../material-traceability/DigitalMaterialTraceability.html" class="px-3 py-2.5 rounded text-light-inverse-on-surface hover:bg-navy-muted font-label text-label-lg">Ketertelusuran Digital</a>
+        </nav>
+      </div>
+    </div>
+
+    <!-- Main Column -->
+    <div class="flex-1 flex flex-col min-w-0">
+      <!-- Top Header -->
+      <header class="h-16 bg-light-surface border-b border-light-outline-variant px-gutter-lg flex items-center justify-between gap-gutter-md sticky top-0 z-20">
+        <div class="flex items-center gap-gutter-sm min-w-0">
+          <button type="button" onclick="toggleMobileNav()" aria-label="Buka menu navigasi" class="lg:hidden inline-flex items-center justify-center w-10 h-10 rounded border border-light-outline-variant text-navy">
+            <span class="material-symbols-outlined" aria-hidden="true">menu</span>
+          </button>
+          <div class="flex flex-col min-w-0">
+            <h1 data-design-text-token="headline-md" class="font-headline text-headline-md text-navy truncate">Optimasi Grafitisasi AI</h1>
+            <p data-design-text-token="body-sm" class="font-body text-body-sm text-light-on-surface-variant hidden sm:block">Sistem pendukung keputusan untuk rekomendasi parameter eksperimen grafitisasi katalitik</p>
+          </div>
+        </div>
+
+        <div class="flex items-center gap-gutter-md shrink-0">
+          <span class="hidden md:inline-flex items-center gap-1.5 px-2.5 py-1 rounded-full bg-light-primary-container text-light-on-primary-container">
+            <span class="material-symbols-outlined text-title-md" aria-hidden="true">auto_awesome</span>
+            <span data-design-text-token="label-sm" class="font-label text-label-sm">Fitur Inti AI</span>
+          </span>
+
+          <button data-component-id="button-icon" data-component-type="button" data-component-variant="icon" type="button" aria-label="Notifikasi sistem" class="relative inline-flex items-center justify-center w-10 h-10 rounded bg-light-surface text-light-on-surface-variant border border-light-outline-variant hover:bg-light-surface-container-low hover:text-navy transition-colors duration-state-change">
+            <span class="material-symbols-outlined text-title-lg" aria-hidden="true">notifications</span>
+          </button>
+
+          <div class="flex items-center gap-gutter-sm pl-gutter-sm border-l border-light-outline-variant">
+            <div class="w-9 h-9 rounded-full bg-navy text-on-navy flex items-center justify-center font-headline text-label-md">NK</div>
+            <div class="hidden sm:flex flex-col">
+              <span data-design-text-token="label-md" class="font-label text-label-md text-navy">Dr. Nadia Kusuma</span>
+              <span data-design-text-token="body-sm" class="font-body text-body-sm text-light-on-surface-variant">Peneliti Material</span>
+            </div>
+          </div>
+        </div>
+      </header>
+
+      <!-- Main Content -->
+      <main class="flex-1 p-gutter-lg max-w-[1440px] w-full mx-auto flex flex-col gap-gutter-lg">
+
+        <!-- 2-Column Optimization Workspace -->
+        <div class="grid grid-cols-1 lg:grid-cols-12 gap-gutter-lg items-start">
+
+          <!-- Left: Input Parameters & Target Objectives (5 cols) -->
+          <section class="lg:col-span-5 bg-light-surface rounded-md border border-light-outline-variant p-gutter-lg flex flex-col gap-gutter-md">
+            <header class="border-b border-light-outline-variant pb-gutter-md">
+              <h2 data-design-text-token="title-lg" class="font-headline text-title-lg text-navy">Parameter &amp; Target Optimasi</h2>
+              <p data-design-text-token="body-sm" class="font-body text-body-sm text-light-on-surface-variant">Atur rentang parameter sintesis dan pilih objektif optimasi multi-tujuan.</p>
+            </header>
+
+            <form onsubmit="runAiOptimization(event)" class="flex flex-col gap-gutter-md">
+              <div class="grid grid-cols-1 sm:grid-cols-2 gap-gutter-md">
+                <label class="flex flex-col gap-1">
+                  <span class="font-label text-label-md text-navy">Suhu Grafitisasi (°C)</span>
+                  <input id="opt-temp" type="number" value="950" min="700" max="1200" class="w-full px-3 py-2 rounded border border-light-outline-variant bg-light-surface font-mono text-mono-md focus:border-light-primary focus:ring-1 focus:ring-light-primary">
+                </label>
+                <label class="flex flex-col gap-1">
+                  <span class="font-label text-label-md text-navy">Waktu Tahan (menit)</span>
+                  <input id="opt-time" type="number" value="120" min="30" max="240" class="w-full px-3 py-2 rounded border border-light-outline-variant bg-light-surface font-mono text-mono-md focus:border-light-primary focus:ring-1 focus:ring-light-primary">
+                </label>
+                <label class="flex flex-col gap-1">
+                  <span class="font-label text-label-md text-navy">Rasio Katalis Besi (%)</span>
+                  <input id="opt-catalyst" type="number" step="0.5" value="5.0" min="1" max="15" class="w-full px-3 py-2 rounded border border-light-outline-variant bg-light-surface font-mono text-mono-md focus:border-light-primary focus:ring-1 focus:ring-light-primary">
+                </label>
+                <label class="flex flex-col gap-1">
+                  <span class="font-label text-label-md text-navy">Jenis Prekursor</span>
+                  <select id="opt-precursor" class="w-full px-3 py-2 rounded border border-light-outline-variant bg-light-surface font-body text-body-md focus:border-light-primary focus:ring-1 focus:ring-light-primary">
+                    <option value="Bio-Char Sisik Kakap">Bio-Char Sisik Kakap</option>
+                    <option value="Bio-Char Sisik Bandeng">Bio-Char Sisik Bandeng</option>
+                    <option value="Campuran Sisik Terpurifikasi">Campuran Sisik Terpurifikasi</option>
+                  </select>
+                </label>
+                <label class="flex flex-col gap-1">
+                  <span class="font-label text-label-md text-navy">Kondisi Pra-Perlakuan</span>
+                  <select id="opt-pretreat" class="w-full px-3 py-2 rounded border border-light-outline-variant bg-light-surface font-body text-body-md focus:border-light-primary focus:ring-1 focus:ring-light-primary">
+                    <option value="Demineralisasi HCl 1.0 M">Demineralisasi HCl 1.0 M</option>
+                    <option value="Demineralisasi HCl 1.5 M">Demineralisasi HCl 1.5 M</option>
+                    <option value="Pencucian Asam Sitrat">Pencucian Asam Sitrat</option>
+                  </select>
+                </label>
+                <label class="flex flex-col gap-1">
+                  <span class="font-label text-label-md text-navy">Jenis Atmosfer</span>
+                  <select id="opt-atmos" class="w-full px-3 py-2 rounded border border-light-outline-variant bg-light-surface font-body text-body-md focus:border-light-primary focus:ring-1 focus:ring-light-primary">
+                    <option value="Gas Nitrogen (N2)">Gas Nitrogen (N2)</option>
+                    <option value="Gas Argon (Ar)">Gas Argon (Ar)</option>
+                    <option value="Campuran N2 / H2 (95:5)">Campuran N2 / H2 (95:5)</option>
+                  </select>
+                </label>
+              </div>
+
+              <!-- Target Objectives -->
+              <div class="flex flex-col gap-2 pt-2 border-t border-light-outline-variant">
+                <span class="font-label text-label-md text-navy">Objektif Target Optimasi</span>
+                <div class="grid grid-cols-1 sm:grid-cols-2 gap-2">
+                  <label class="flex items-center gap-2 p-2 rounded bg-light-surface-container-low border border-light-outline-variant cursor-pointer">
+                    <input type="checkbox" checked class="rounded text-light-primary focus:ring-light-primary">
+                    <span class="font-body text-body-sm text-light-on-surface">Tingkatkan keteraturan grafitik</span>
+                  </label>
+                  <label class="flex items-center gap-2 p-2 rounded bg-light-surface-container-low border border-light-outline-variant cursor-pointer">
+                    <input type="checkbox" checked class="rounded text-light-primary focus:ring-light-primary">
+                    <span class="font-body text-body-sm text-light-on-surface">Kurangi residu abu &amp; katalis</span>
+                  </label>
+                  <label class="flex items-center gap-2 p-2 rounded bg-light-surface-container-low border border-light-outline-variant cursor-pointer">
+                    <input type="checkbox" checked class="rounded text-light-primary focus:ring-light-primary">
+                    <span class="font-body text-body-sm text-light-on-surface">Kendalikan luas permukaan spesifik</span>
+                  </label>
+                  <label class="flex items-center gap-2 p-2 rounded bg-light-surface-container-low border border-light-outline-variant cursor-pointer">
+                    <input type="checkbox" checked class="rounded text-light-primary focus:ring-light-primary">
+                    <span class="font-body text-body-sm text-light-on-surface">Tingkatkan rendemen produksi</span>
+                  </label>
+                  <label class="flex items-center gap-2 p-2 rounded bg-light-surface-container-low border border-light-outline-variant cursor-pointer">
+                    <input type="checkbox" checked class="rounded text-light-primary focus:ring-light-primary">
+                    <span class="font-body text-body-sm text-light-on-surface">Kurangi konsumsi energi</span>
+                  </label>
+                  <label class="flex items-center gap-2 p-2 rounded bg-light-surface-container-low border border-light-outline-variant cursor-pointer">
+                    <input type="checkbox" checked class="rounded text-light-primary focus:ring-light-primary">
+                    <span class="font-body text-body-sm text-light-on-surface">Minimalkan biaya produksi / kg</span>
+                  </label>
+                </div>
+              </div>
+
+              <button data-component-id="button-with-icon" data-component-type="button" data-component-variant="with-icon" type="submit" class="w-full inline-flex items-center justify-center gap-gutter-sm px-gutter-md py-3 rounded bg-light-primary text-light-on-primary hover:bg-light-tertiary transition-colors duration-state-change">
+                <span class="material-symbols-outlined text-title-lg" aria-hidden="true">auto_awesome</span>
+                <span data-design-text-token="label-lg" class="font-label text-label-lg">Run AI Optimization</span>
+              </button>
+            </form>
+          </section>
+
+          <!-- Right: Simulated AI Recommendation Output (7 cols) -->
+          <section id="opt-result-panel" class="lg:col-span-7 flex flex-col gap-gutter-md">
+
+            <!-- Recommendation Banner -->
+            <article class="bg-light-surface rounded-md border border-light-primary p-gutter-lg shadow-sm flex flex-col gap-gutter-md">
+              <header class="flex flex-wrap items-center justify-between gap-2">
+                <div class="flex items-center gap-gutter-sm">
+                  <span class="inline-flex items-center justify-center w-9 h-9 rounded bg-light-primary-container text-light-on-primary-container">
+                    <span class="material-symbols-outlined text-title-lg" aria-hidden="true">recommend</span>
+                  </span>
+                  <div>
+                    <span class="font-label text-label-sm text-light-primary">SIMULASI REKOMENDASI AI</span>
+                    <h2 id="opt-rec-title" class="font-headline text-title-lg text-navy">Kandidat Eksperimen B (Terbaik)</h2>
+                  </div>
+                </div>
+                <span class="inline-flex items-center gap-1.5 px-3 py-1 rounded-full bg-light-secondary-container text-navy font-mono text-mono-sm">
+                  Keyakinan Prediksi: 87% (±4.2%)
+                </span>
+              </header>
+
+              <p class="font-body text-body-md text-light-on-surface bg-light-surface-container-low p-3 rounded border border-light-outline-variant">
+                &#34;AI Recommendation: Experiment B is the most promising candidate based on the selected material quality and process efficiency objectives.&#34;
+              </p>
+
+              <!-- Recommended Parameters Pills -->
+              <div class="grid grid-cols-2 sm:grid-cols-4 gap-gutter-sm">
+                <div class="p-3 rounded bg-light-surface-container-low border border-light-outline-variant">
+                  <span class="font-label text-label-sm text-light-on-surface-variant block">Suhu Rekomendasi</span>
+                  <span id="rec-temp" class="font-mono text-title-md text-navy tabular-nums">950 °C</span>
+                </div>
+                <div class="p-3 rounded bg-light-surface-container-low border border-light-outline-variant">
+                  <span class="font-label text-label-sm text-light-on-surface-variant block">Waktu Tahan</span>
+                  <span id="rec-time" class="font-mono text-title-md text-navy tabular-nums">120 mnt</span>
+                </div>
+                <div class="p-3 rounded bg-light-surface-container-low border border-light-outline-variant">
+                  <span class="font-label text-label-sm text-light-on-surface-variant block">Katalis Besi (Fe)</span>
+                  <span id="rec-cat" class="font-mono text-title-md text-navy tabular-nums">5.0 %</span>
+                </div>
+                <div class="p-3 rounded bg-light-surface-container-low border border-light-outline-variant">
+                  <span class="font-label text-label-sm text-light-on-surface-variant block">Atmosfer</span>
+                  <span class="font-mono text-title-md text-navy">Gas N2</span>
+                </div>
+              </div>
+
+              <!-- Predicted Outcomes & Comparison with Baseline -->
+              <div class="overflow-x-auto rounded border border-light-outline-variant">
+                <table class="w-full text-left border-collapse">
+                  <thead class="bg-light-surface-container-low border-b border-light-outline-variant">
+                    <tr>
+                      <th scope="col" class="px-gutter-md py-2.5 font-label text-label-md text-navy">Indikator Kinerja</th>
+                      <th scope="col" class="px-gutter-md py-2.5 font-label text-label-md text-light-on-surface-variant">Eksperimen Baseline</th>
+                      <th scope="col" class="px-gutter-md py-2.5 font-label text-label-md text-light-primary">Kandidat B (AI)</th>
+                      <th scope="col" class="px-gutter-md py-2.5 font-label text-label-md text-navy">Selisih</th>
+                    </tr>
+                  </thead>
+                  <tbody class="divide-y divide-light-outline-variant">
+                    <tr>
+                      <td class="px-gutter-md py-2.5 font-body text-body-md">Prediksi Kualitas Material</td>
+                      <td class="px-gutter-md py-2.5 font-mono text-mono-md tabular-nums">78.4 / 100</td>
+                      <td class="px-gutter-md py-2.5 font-mono text-mono-md text-light-primary font-bold tabular-nums">86.4 / 100</td>
+                      <td class="px-gutter-md py-2.5 font-mono text-mono-sm text-success tabular-nums">+8.0 pts</td>
+                    </tr>
+                    <tr>
+                      <td class="px-gutter-md py-2.5 font-body text-body-md">Estimasi Rendemen</td>
+                      <td class="px-gutter-md py-2.5 font-mono text-mono-md tabular-nums">30.2%</td>
+                      <td class="px-gutter-md py-2.5 font-mono text-mono-md text-light-primary font-bold tabular-nums">34.1%</td>
+                      <td class="px-gutter-md py-2.5 font-mono text-mono-sm text-success tabular-nums">+3.9%</td>
+                    </tr>
+                    <tr>
+                      <td class="px-gutter-md py-2.5 font-body text-body-md">Estimasi Konsumsi Energi</td>
+                      <td class="px-gutter-md py-2.5 font-mono text-mono-md tabular-nums">17.2 kWh/kg</td>
+                      <td class="px-gutter-md py-2.5 font-mono text-mono-md text-light-primary font-bold tabular-nums">14.7 kWh/kg</td>
+                      <td class="px-gutter-md py-2.5 font-mono text-mono-sm text-success tabular-nums">-14.5%</td>
+                    </tr>
+                    <tr>
+                      <td class="px-gutter-md py-2.5 font-body text-body-md">Estimasi Biaya Produksi / kg</td>
+                      <td class="px-gutter-md py-2.5 font-mono text-mono-md tabular-nums">Rp 148.000</td>
+                      <td class="px-gutter-md py-2.5 font-mono text-mono-md text-light-primary font-bold tabular-nums">Rp 126.500</td>
+                      <td class="px-gutter-md py-2.5 font-mono text-mono-sm text-success tabular-nums">-Rp 21.500</td>
+                    </tr>
+                  </tbody>
+                </table>
+              </div>
+
+              <!-- Why this recommendation? -->
+              <div class="rounded bg-light-surface-container-low border border-light-outline-variant p-gutter-md flex flex-col gap-1.5">
+                <h3 class="font-label text-label-md text-navy flex items-center gap-1.5">
+                  <span class="material-symbols-outlined text-light-primary text-title-md" aria-hidden="true">lightbulb</span>
+                  <span>Why this recommendation? (Mengapa kandidat ini dipilih?)</span>
+                </h3>
+                <p class="font-body text-body-md text-light-on-surface-variant text-pretty">
+                  AI memilih kondisi eksperimen B berdasarkan data historis simulasi, hasil prediksi keteraturan grafitik, dan keseimbangan objektif efisiensi. Suhu 950°C dengan katalis Fe 5% menghindari pemborosan energi di atas 1050°C sambil menjaga residu katalis tetap rendah.
+                </p>
+              </div>
+
+              <!-- Mandatory Validation Warning -->
+              <div class="rounded bg-warning-container border border-warning p-gutter-md flex items-start gap-gutter-sm text-on-warning-container">
+                <span class="material-symbols-outlined text-title-lg shrink-0" aria-hidden="true">warning</span>
+                <p class="font-body text-body-md font-medium">
+                  AI recommendations are preliminary predictions and must be validated through laboratory experiments. (Rekomendasi AI adalah prediksi awal dan wajib divalidasi melalui eksperimen laboratorium.)
+                </p>
+              </div>
+            </article>
+          </section>
+        </div>
+
+      </main>
+    </div>
+  </div>
+
+  <script>
+    function toggleMobileNav() {
+      var drawer = document.getElementById('mobile-nav-drawer');
+      if (drawer) drawer.classList.toggle('hidden');
+    }
+    function runAiOptimization(e) {
+      e.preventDefault();
+      var temp = document.getElementById('opt-temp').value || '950';
+      var time = document.getElementById('opt-time').value || '120';
+      var cat = document.getElementById('opt-catalyst').value || '5.0';
+      document.getElementById('rec-temp').textContent = temp + ' °C';
+      document.getElementById('rec-time').textContent = time + ' mnt';
+      document.getElementById('rec-cat').textContent = cat + ' %';
+      var panel = document.getElementById('opt-result-panel');
+      panel.classList.add('ring-2', 'ring-light-primary', 'rounded-md');
+      setTimeout(function() {
+        panel.classList.remove('ring-2', 'ring-light-primary');
+      }, 600);
+    }
+  </script>
+
+
+</body></html>

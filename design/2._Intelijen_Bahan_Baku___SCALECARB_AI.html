@@ -1,0 +1,498 @@
+<!DOCTYPE html><html lang="id"><head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Intelijen Bahan Baku — SCALECARB AI</title>
+  <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+  <script id="tailwind-config" data-stitch-original-src="6da5ece271f48ade===../../tailwind.config.js">/** @type {import('tailwindcss').Config} */
+globalThis.tailwind = globalThis.tailwind || {};
+globalThis.tailwind.config = {
+  darkMode: 'class',
+  theme: {
+    extend: {
+      colors: {
+        'navy': '#0F2942',
+        'on-navy': '#FFFFFF',
+        'navy-muted': '#1E3A5F',
+        'success': '#15803D',
+        'on-success': '#FFFFFF',
+        'success-container': '#DCFCE7',
+        'on-success-container': '#14532D',
+        'warning': '#B45309',
+        'on-warning': '#FFFFFF',
+        'warning-container': '#FEF3C7',
+        'on-warning-container': '#78350F',
+        'light-primary': '#14532D',
+        'light-on-primary': '#FFFFFF',
+        'light-primary-container': '#DCFCE7',
+        'light-on-primary-container': '#00391A',
+        'light-secondary': '#0F2942',
+        'light-on-secondary': '#FFFFFF',
+        'light-secondary-container': '#E0ECF8',
+        'light-on-secondary-container': '#0F2942',
+        'light-tertiary': '#2E6A41',
+        'light-on-tertiary': '#FFFFFF',
+        'light-tertiary-container': '#E6F4EA',
+        'light-on-tertiary-container': '#00210D',
+        'light-error': '#BA1A1A',
+        'light-on-error': '#FFFFFF',
+        'light-error-container': '#FFDAD6',
+        'light-on-error-container': '#93000A',
+        'light-background': '#F5F7F5',
+        'light-on-background': '#111827',
+        'light-surface': '#FFFFFF',
+        'light-surface-dim': '#E5E7EB',
+        'light-surface-bright': '#FFFFFF',
+        'light-surface-container-lowest': '#FFFFFF',
+        'light-surface-container-low': '#F8FAF8',
+        'light-surface-container': '#F1F4F1',
+        'light-surface-container-high': '#E8ECE8',
+        'light-surface-container-highest': '#DCE2DC',
+        'light-on-surface': '#111827',
+        'light-surface-variant': '#E2E8F0',
+        'light-on-surface-variant': '#475569',
+        'light-outline': '#64748B',
+        'light-outline-variant': '#CBD5E1',
+        'light-inverse-surface': '#0F2942',
+        'light-inverse-on-surface': '#F8FAFC',
+        'light-inverse-primary': '#86EFAC',
+      },
+      borderRadius: {
+        'sm': '6px',
+        'DEFAULT': '8px',
+        'md': '12px',
+        'lg': '16px',
+        'xl': '20px',
+        'full': '9999px',
+      },
+      spacing: {
+        'gutter-xs': '4px',
+        'gutter-sm': '8px',
+        'gutter-md': '16px',
+        'gutter-lg': '24px',
+        'gutter-xl': '32px',
+        'section': '32px',
+        'page-margin': '24px',
+      },
+      fontFamily: {
+        'display': ['"Space Grotesk"', 'sans-serif'],
+        'headline': ['"Space Grotesk"', 'sans-serif'],
+        'title': ['"Geist"', 'sans-serif'],
+        'body': ['"Geist"', 'sans-serif'],
+        'label': ['"Geist"', 'sans-serif'],
+        'mono': ['"Space Mono"', 'monospace'],
+      },
+      fontSize: {
+        'display-lg': ['36px', { lineHeight: '42px', letterSpacing: '-0.5px', fontWeight: '700' }],
+        'display-lg-mobile': ['28px', { lineHeight: '34px', letterSpacing: '-0.25px', fontWeight: '700' }],
+        'headline-lg': ['24px', { lineHeight: '32px', letterSpacing: '-0.25px', fontWeight: '700' }],
+        'headline-md': ['20px', { lineHeight: '28px', letterSpacing: '0px', fontWeight: '600' }],
+        'title-lg': ['18px', { lineHeight: '24px', letterSpacing: '0px', fontWeight: '600' }],
+        'title-md': ['16px', { lineHeight: '22px', letterSpacing: '0px', fontWeight: '600' }],
+        'body-lg': ['15px', { lineHeight: '22px', letterSpacing: '0px', fontWeight: '400' }],
+        'body-md': ['14px', { lineHeight: '20px', letterSpacing: '0px', fontWeight: '400' }],
+        'body-sm': ['12px', { lineHeight: '16px', letterSpacing: '0px', fontWeight: '400' }],
+        'label-lg': ['14px', { lineHeight: '20px', letterSpacing: '0px', fontWeight: '600' }],
+        'label-md': ['12px', { lineHeight: '16px', letterSpacing: '0.2px', fontWeight: '600' }],
+        'label-sm': ['11px', { lineHeight: '14px', letterSpacing: '0.3px', fontWeight: '600' }],
+        'mono-md': ['13px', { lineHeight: '18px', letterSpacing: '0px', fontWeight: '400' }],
+        'mono-sm': ['11px', { lineHeight: '16px', letterSpacing: '0px', fontWeight: '400' }],
+      },
+      transitionDuration: {
+        'state-change': '150ms',
+        'surface-enter': '250ms',
+        'surface-exit': '150ms',
+      },
+      transitionDelay: {
+        'state-change': '0ms',
+        'surface-enter': '0ms',
+        'surface-exit': '0ms',
+      },
+      transitionTimingFunction: {
+        'state-change': 'ease-out',
+        'surface-enter': 'cubic-bezier(0.2, 0, 0, 1)',
+        'surface-exit': 'cubic-bezier(0.3, 0, 1, 1)',
+      },
+    },
+  },
+};
+if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
+</script>
+  <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@500;600;700&amp;family=Geist:wght@400;500;600;700&amp;family=Space+Mono:wght@400;700&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=block" rel="stylesheet">
+  <style>.material-symbols-outlined, .material-symbols-rounded, .material-symbols-sharp, .material-icons { display: inline-block; width: 1em; height: 1em; line-height: 1 !important; box-sizing: content-box; overflow: hidden; white-space: nowrap; direction: ltr; vertical-align: middle; }</style>
+</head>
+<body class="bg-light-background text-light-on-background font-body antialiased">
+  <div class="min-h-screen flex bg-light-background">
+
+    <!-- Left Sidebar Navigation (Desktop) -->
+    <aside class="hidden lg:flex lg:flex-col w-64 shrink-0 bg-navy text-on-navy min-h-screen justify-between border-r border-navy-muted">
+      <div class="flex flex-col gap-gutter-lg p-gutter-md">
+        <a href="../dashboard-overview/DashboardOverview.html" class="flex items-center gap-gutter-sm px-2 py-2 rounded hover:bg-navy-muted transition-colors duration-state-change">
+          <div class="w-9 h-9 rounded bg-light-primary flex items-center justify-center shrink-0">
+            <svg width="22" height="22" viewBox="0 0 24 24" fill="none" aria-hidden="true">
+              <path d="M12 2L20 6.5V17.5L12 22L4 17.5V6.5L12 2Z" stroke="#FFFFFF" stroke-width="1.8" stroke-linejoin="round"></path>
+              <path d="M12 7C14.8 7 17 9.2 17 12C17 14.8 14.8 17 12 17C9.2 17 7 14.8 7 12" stroke="#86EFAC" stroke-width="1.8" stroke-linecap="round"></path>
+              <circle cx="12" cy="12" r="2" fill="#FFFFFF"></circle>
+            </svg>
+          </div>
+          <div class="flex flex-col">
+            <span data-design-text-token="title-md" class="font-headline text-title-md text-on-navy tracking-tight">SCALECARB AI</span>
+            <span data-design-text-token="label-sm" class="font-label text-label-sm text-light-inverse-primary">Bio-Carbon Intelligence</span>
+          </div>
+        </a>
+
+        <nav aria-label="Navigasi Utama" class="flex flex-col gap-1">
+          <a href="../dashboard-overview/DashboardOverview.html" class="flex items-center gap-gutter-sm px-3 py-2.5 rounded text-light-inverse-on-surface hover:bg-navy-muted transition-colors duration-state-change">
+            <span class="material-symbols-outlined text-title-lg" aria-hidden="true">dashboard</span>
+            <span data-design-text-token="label-lg" class="font-label text-label-lg">Ringkasan Dashboard</span>
+          </a>
+          <a href="../raw-material/RawMaterialIntelligence.html" aria-current="page" class="flex items-center gap-gutter-sm px-3 py-2.5 rounded bg-light-primary text-light-on-primary transition-colors duration-state-change">
+            <span class="material-symbols-outlined text-title-lg" aria-hidden="true">biotech</span>
+            <span data-design-text-token="label-lg" class="font-label text-label-lg">Intelijen Bahan Baku</span>
+          </a>
+          <a href="../ai-optimization/AiGraphitizationOptimization.html" class="flex items-center justify-between gap-gutter-xs px-3 py-2.5 rounded text-light-inverse-on-surface hover:bg-navy-muted transition-colors duration-state-change">
+            <span class="flex items-center gap-gutter-sm">
+              <span class="material-symbols-outlined text-title-lg" aria-hidden="true">auto_awesome</span>
+              <span data-design-text-token="label-lg" class="font-label text-label-lg">Optimasi Grafitisasi</span>
+            </span>
+            <span class="px-1.5 py-0.5 rounded bg-navy-muted text-light-inverse-primary font-label text-label-sm">INTI</span>
+          </a>
+          <a href="../quality-prediction/MaterialQualityPrediction.html" class="flex items-center gap-gutter-sm px-3 py-2.5 rounded text-light-inverse-on-surface hover:bg-navy-muted transition-colors duration-state-change">
+            <span class="material-symbols-outlined text-title-lg" aria-hidden="true">analytics</span>
+            <span data-design-text-token="label-lg" class="font-label text-label-lg">Prediksi Kualitas</span>
+          </a>
+          <a href="../batch-monitoring/BatchQualityMonitoring.html" class="flex items-center gap-gutter-sm px-3 py-2.5 rounded text-light-inverse-on-surface hover:bg-navy-muted transition-colors duration-state-change">
+            <span class="material-symbols-outlined text-title-lg" aria-hidden="true">fact_check</span>
+            <span data-design-text-token="label-lg" class="font-label text-label-lg">Pemantauan Batch</span>
+          </a>
+          <a href="../material-traceability/DigitalMaterialTraceability.html" class="flex items-center gap-gutter-sm px-3 py-2.5 rounded text-light-inverse-on-surface hover:bg-navy-muted transition-colors duration-state-change">
+            <span class="material-symbols-outlined text-title-lg" aria-hidden="true">qr_code_2</span>
+            <span data-design-text-token="label-lg" class="font-label text-label-lg">Ketertelusuran Digital</span>
+          </a>
+        </nav>
+      </div>
+
+      <div class="p-gutter-md">
+        <div class="rounded bg-navy-muted p-3 flex flex-col gap-1 border border-light-outline">
+          <div class="flex items-center gap-1.5 text-light-inverse-primary">
+            <span class="material-symbols-outlined text-title-md" aria-hidden="true">science</span>
+            <span data-design-text-token="label-sm" class="font-label text-label-sm">Prototipe Riset Awal</span>
+          </div>
+          <p data-design-text-token="body-sm" class="font-body text-body-sm text-light-inverse-on-surface opacity-90">
+            Menggunakan data simulasi untuk validasi konsep anoda bio-karbon sisik ikan.
+          </p>
+        </div>
+      </div>
+    </aside>
+
+    <!-- Mobile Navigation Drawer -->
+    <div id="mobile-nav-drawer" class="fixed inset-0 z-40 hidden lg:hidden" role="dialog" aria-modal="true" aria-label="Menu Navigasi">
+      <div class="fixed inset-0 bg-navy opacity-50" onclick="toggleMobileNav()"></div>
+      <div class="relative w-64 max-w-full bg-navy text-on-navy min-h-screen p-gutter-md flex flex-col gap-gutter-lg z-50">
+        <div class="flex items-center justify-between">
+          <span class="font-headline text-title-md text-on-navy">SCALECARB AI</span>
+          <button type="button" onclick="toggleMobileNav()" aria-label="Tutup menu" class="p-1.5 rounded hover:bg-navy-muted">
+            <span class="material-symbols-outlined" aria-hidden="true">close</span>
+          </button>
+        </div>
+        <nav class="flex flex-col gap-1">
+          <a href="../dashboard-overview/DashboardOverview.html" class="px-3 py-2.5 rounded text-light-inverse-on-surface hover:bg-navy-muted font-label text-label-lg">Ringkasan Dashboard</a>
+          <a href="../raw-material/RawMaterialIntelligence.html" class="px-3 py-2.5 rounded bg-light-primary text-light-on-primary font-label text-label-lg">Intelijen Bahan Baku</a>
+          <a href="../ai-optimization/AiGraphitizationOptimization.html" class="px-3 py-2.5 rounded text-light-inverse-on-surface hover:bg-navy-muted font-label text-label-lg">Optimasi Grafitisasi</a>
+          <a href="../quality-prediction/MaterialQualityPrediction.html" class="px-3 py-2.5 rounded text-light-inverse-on-surface hover:bg-navy-muted font-label text-label-lg">Prediksi Kualitas</a>
+          <a href="../batch-monitoring/BatchQualityMonitoring.html" class="px-3 py-2.5 rounded text-light-inverse-on-surface hover:bg-navy-muted font-label text-label-lg">Pemantauan Batch</a>
+          <a href="../material-traceability/DigitalMaterialTraceability.html" class="px-3 py-2.5 rounded text-light-inverse-on-surface hover:bg-navy-muted font-label text-label-lg">Ketertelusuran Digital</a>
+        </nav>
+      </div>
+    </div>
+
+    <!-- Main Column -->
+    <div class="flex-1 flex flex-col min-w-0">
+      <!-- Top Header -->
+      <header class="h-16 bg-light-surface border-b border-light-outline-variant px-gutter-lg flex items-center justify-between gap-gutter-md sticky top-0 z-20">
+        <div class="flex items-center gap-gutter-sm min-w-0">
+          <button type="button" onclick="toggleMobileNav()" aria-label="Buka menu navigasi" class="lg:hidden inline-flex items-center justify-center w-10 h-10 rounded border border-light-outline-variant text-navy">
+            <span class="material-symbols-outlined" aria-hidden="true">menu</span>
+          </button>
+          <div class="flex flex-col min-w-0">
+            <h1 data-design-text-token="headline-md" class="font-headline text-headline-md text-navy truncate">Intelijen Bahan Baku</h1>
+            <p data-design-text-token="body-sm" class="font-body text-body-sm text-light-on-surface-variant hidden sm:block">Evaluasi kelayakan limbah sisik ikan berbasis aturan laboratorium awal</p>
+          </div>
+        </div>
+
+        <div class="flex items-center gap-gutter-md shrink-0">
+          <span class="hidden md:inline-flex items-center gap-1.5 px-2.5 py-1 rounded-full bg-light-surface-container text-navy border border-light-outline-variant">
+            <span class="w-2 h-2 rounded-full bg-light-primary"></span>
+            <span data-design-text-token="label-sm" class="font-label text-label-sm">Evaluasi Berbasis Aturan</span>
+          </span>
+
+          <button data-component-id="button-icon" data-component-type="button" data-component-variant="icon" type="button" aria-label="Notifikasi sistem" class="relative inline-flex items-center justify-center w-10 h-10 rounded bg-light-surface text-light-on-surface-variant border border-light-outline-variant hover:bg-light-surface-container-low hover:text-navy transition-colors duration-state-change">
+            <span class="material-symbols-outlined text-title-lg" aria-hidden="true">notifications</span>
+            <span class="absolute top-2 right-2 w-2 h-2 rounded-full bg-light-primary"></span>
+          </button>
+
+          <div class="flex items-center gap-gutter-sm pl-gutter-sm border-l border-light-outline-variant">
+            <div class="w-9 h-9 rounded-full bg-navy text-on-navy flex items-center justify-center font-headline text-label-md">NK</div>
+            <div class="hidden sm:flex flex-col">
+              <span data-design-text-token="label-md" class="font-label text-label-md text-navy">Dr. Nadia Kusuma</span>
+              <span data-design-text-token="body-sm" class="font-body text-body-sm text-light-on-surface-variant">Peneliti Material</span>
+            </div>
+          </div>
+        </div>
+      </header>
+
+      <!-- Main Content -->
+      <main class="flex-1 p-gutter-lg max-w-[1440px] w-full mx-auto flex flex-col gap-gutter-lg">
+
+        <!-- Rule-based Notice -->
+        <div class="rounded-md bg-light-secondary-container border border-light-outline-variant px-gutter-md py-3 flex items-center gap-gutter-sm text-light-on-secondary-container">
+          <span class="material-symbols-outlined text-title-lg shrink-0" aria-hidden="true">rule</span>
+          <p data-design-text-token="body-md" class="font-body text-body-md">
+            Penilaian kualitas bahan baku pada prototipe awal ini menggunakan <strong>evaluasi berbasis aturan (rule-based)</strong> dari parameter uji fisik-kimia laboratorium, bukan pengenalan gambar otomatis.
+          </p>
+        </div>
+
+        <!-- Two Column Layout: Input Form + Quality Assessment Card -->
+        <div class="grid grid-cols-1 lg:grid-cols-12 gap-gutter-lg items-start">
+
+          <!-- Left: Raw Material Test Data Form (7 cols) -->
+          <section class="lg:col-span-7 bg-light-surface rounded-md border border-light-outline-variant p-gutter-lg flex flex-col gap-gutter-md">
+            <header class="flex flex-col gap-1 border-b border-light-outline-variant pb-gutter-md">
+              <h2 data-design-text-token="title-lg" class="font-headline text-title-lg text-navy">Input Data Uji Bahan Baku Sisik Ikan</h2>
+              <p data-design-text-token="body-sm" class="font-body text-body-sm text-light-on-surface-variant">Masukkan hasil pengukuran awal bahan baku sebelum tahap demineralisasi dan karbonisasi.</p>
+            </header>
+
+            <form id="raw-material-form" onsubmit="analyzeRawMaterial(event)" class="grid grid-cols-1 sm:grid-cols-2 gap-gutter-md">
+              <label data-component-id="input-field-text" data-component-type="input-field" data-component-variant="text" class="flex flex-col gap-1.5">
+                <span data-design-text-token="label-md" class="font-label text-label-md text-navy">Batch ID</span>
+                <input id="rm-batch-id" type="text" value="RM-2026-049" class="w-full px-3 py-2 rounded border border-light-outline-variant bg-light-surface text-light-on-surface font-mono text-mono-md focus:border-light-primary focus:ring-1 focus:ring-light-primary">
+              </label>
+
+              <label class="flex flex-col gap-1.5">
+                <span data-design-text-token="label-md" class="font-label text-label-md text-navy">Sumber Bahan Baku</span>
+                <select id="rm-source" class="w-full px-3 py-2 rounded border border-light-outline-variant bg-light-surface text-light-on-surface font-body text-body-md focus:border-light-primary focus:ring-1 focus:ring-light-primary">
+                  <option value="Kakap Merah (Indramayu)">Sisik Kakap Merah — Indramayu</option>
+                  <option value="Bandeng (Sidoarjo)">Sisik Bandeng — Sidoarjo</option>
+                  <option value="Nila (Cirata)">Sisik Nila — Cirata</option>
+                  <option value="Kakap Putih (Lampung)">Sisik Kakap Putih — Lampung</option>
+                </select>
+              </label>
+
+              <label class="flex flex-col gap-1.5">
+                <span data-design-text-token="label-md" class="font-label text-label-md text-navy">Massa Bahan Baku (kg)</span>
+                <input id="rm-mass" type="number" step="0.1" value="25.0" class="w-full px-3 py-2 rounded border border-light-outline-variant bg-light-surface text-light-on-surface font-mono text-mono-md focus:border-light-primary focus:ring-1 focus:ring-light-primary">
+                <span class="font-body text-body-sm text-light-on-surface-variant">Berat kering awal setelah pencucian</span>
+              </label>
+
+              <label class="flex flex-col gap-1.5">
+                <span data-design-text-token="label-md" class="font-label text-label-md text-navy">Kadar Air / Moisture (%)</span>
+                <input id="rm-moisture" type="number" step="0.1" value="8.4" class="w-full px-3 py-2 rounded border border-light-outline-variant bg-light-surface text-light-on-surface font-mono text-mono-md focus:border-light-primary focus:ring-1 focus:ring-light-primary">
+                <span class="font-body text-body-sm text-light-on-surface-variant">Ideal &lt; 10% agar pirolisis stabil</span>
+              </label>
+
+              <label class="flex flex-col gap-1.5">
+                <span data-design-text-token="label-md" class="font-label text-label-md text-navy">Kandungan Mineral / Ca-P (%)</span>
+                <input id="rm-mineral" type="number" step="0.1" value="38.2" class="w-full px-3 py-2 rounded border border-light-outline-variant bg-light-surface text-light-on-surface font-mono text-mono-md focus:border-light-primary focus:ring-1 focus:ring-light-primary">
+                <span class="font-body text-body-sm text-light-on-surface-variant">Hidroksiapatit alami sebelum asam</span>
+              </label>
+
+              <label class="flex flex-col gap-1.5">
+                <span data-design-text-token="label-md" class="font-label text-label-md text-navy">Kadar Abu / Ash Content (%)</span>
+                <input id="rm-ash" type="number" step="0.1" value="29.5" class="w-full px-3 py-2 rounded border border-light-outline-variant bg-light-surface text-light-on-surface font-mono text-mono-md focus:border-light-primary focus:ring-1 focus:ring-light-primary">
+                <span class="font-body text-body-sm text-light-on-surface-variant">Batas wajar pra-demineralisasi &lt; 35%</span>
+              </label>
+
+              <label class="flex flex-col gap-1.5 sm:col-span-2">
+                <span data-design-text-token="label-md" class="font-label text-label-md text-navy">Komposisi Organik / Kolagen (%)</span>
+                <input id="rm-organic" type="number" step="0.1" value="53.4" class="w-full px-3 py-2 rounded border border-light-outline-variant bg-light-surface text-light-on-surface font-mono text-mono-md focus:border-light-primary focus:ring-1 focus:ring-light-primary">
+                <span class="font-body text-body-sm text-light-on-surface-variant">Sumber karbon utama untuk grafitisasi katalitik</span>
+              </label>
+
+              <div class="sm:col-span-2 flex flex-wrap items-center justify-end gap-gutter-sm pt-gutter-sm border-t border-light-outline-variant">
+                <button type="button" onclick="loadHighAshSample()" class="inline-flex items-center justify-center px-gutter-md py-2.5 rounded bg-light-surface text-navy border border-light-outline-variant hover:bg-light-surface-container-low transition-colors duration-state-change">
+                  <span data-design-text-token="label-lg" class="font-label text-label-lg">Contoh Kadar Abu Tinggi</span>
+                </button>
+                <button data-component-id="button-with-icon" data-component-type="button" data-component-variant="with-icon" type="submit" class="inline-flex items-center justify-center gap-gutter-sm px-gutter-md py-2.5 rounded bg-light-primary text-light-on-primary hover:bg-light-tertiary transition-colors duration-state-change">
+                  <span class="material-symbols-outlined text-title-lg" aria-hidden="true">science</span>
+                  <span data-design-text-token="label-lg" class="font-label text-label-lg">Analisis Bahan Baku</span>
+                </button>
+              </div>
+            </form>
+          </section>
+
+          <!-- Right: Quality Assessment Card (5 cols) -->
+          <aside class="lg:col-span-5 flex flex-col gap-gutter-md">
+            <article class="bg-light-surface rounded-md border border-light-outline-variant p-gutter-lg flex flex-col gap-gutter-md shadow-sm">
+              <header class="flex items-center justify-between gap-2 border-b border-light-outline-variant pb-gutter-md">
+                <div>
+                  <span data-design-text-token="label-sm" class="font-label text-label-sm text-light-on-surface-variant">HASIL KLASIFIKASI ATURAN</span>
+                  <h2 id="qa-batch-title" data-design-text-token="title-lg" class="font-headline text-title-lg text-navy">Batch RM-2026-049</h2>
+                </div>
+                <span id="qa-badge" class="inline-flex items-center px-3 py-1 rounded-full bg-success-container text-on-success-container font-label text-label-md">Good</span>
+              </header>
+
+              <!-- Composition Summary Bars -->
+              <div class="flex flex-col gap-3">
+                <div class="flex items-center justify-between text-body-sm">
+                  <span class="text-light-on-surface-variant">Komposisi Organik (Sumber Karbon)</span>
+                  <span id="qa-org-val" class="font-mono text-navy tabular-nums">53.4%</span>
+                </div>
+                <div class="w-full h-2.5 rounded-full bg-light-surface-container-high overflow-hidden">
+                  <div id="qa-org-bar" class="h-full bg-light-primary rounded-full" style="width: 53.4%"></div>
+                </div>
+
+                <div class="flex items-center justify-between text-body-sm">
+                  <span class="text-light-on-surface-variant">Kadar Abu &amp; Mineral</span>
+                  <span id="qa-ash-val" class="font-mono text-navy tabular-nums">29.5%</span>
+                </div>
+                <div class="w-full h-2.5 rounded-full bg-light-surface-container-high overflow-hidden">
+                  <div id="qa-ash-bar" class="h-full bg-navy rounded-full" style="width: 29.5%"></div>
+                </div>
+
+                <div class="flex items-center justify-between text-body-sm">
+                  <span class="text-light-on-surface-variant">Kadar Air (Moisture)</span>
+                  <span id="qa-moist-val" class="font-mono text-navy tabular-nums">8.4%</span>
+                </div>
+                <div class="w-full h-2.5 rounded-full bg-light-surface-container-high overflow-hidden">
+                  <div id="qa-moist-bar" class="h-full bg-light-tertiary rounded-full" style="width: 16.8%"></div>
+                </div>
+              </div>
+
+              <!-- Recommended Pretreatment -->
+              <div class="rounded bg-light-surface-container-low border border-light-outline-variant p-gutter-md flex flex-col gap-1">
+                <div class="flex items-center gap-1.5 text-light-primary">
+                  <span class="material-symbols-outlined text-title-md" aria-hidden="true">cleaning_services</span>
+                  <h3 class="font-label text-label-md text-navy">Rekomendasi Pra-Perlakuan</h3>
+                </div>
+                <p id="qa-pretreatment" class="font-body text-body-md text-light-on-surface">
+                  Demineralisasi standar dengan HCl 1.0 M selama 4 jam pada suhu ruang, dilanjutkan pengeringan oven 80°C.
+                </p>
+              </div>
+
+              <!-- Potential Processing Issues -->
+              <div class="rounded bg-light-surface-container-low border border-light-outline-variant p-gutter-md flex flex-col gap-1">
+                <div class="flex items-center gap-1.5 text-warning">
+                  <span class="material-symbols-outlined text-title-md" aria-hidden="true">info</span>
+                  <h3 class="font-label text-label-md text-navy">Potensi Kendala Proses</h3>
+                </div>
+                <p id="qa-issues" class="font-body text-body-md text-light-on-surface-variant">
+                  Tidak ada kendala signifikan. Kadar air dan abu berada dalam rentang optimal untuk menghasilkan prekursor bio-karbon yang konsisten.
+                </p>
+              </div>
+            </article>
+          </aside>
+        </div>
+
+        <!-- Reference Table of Assessed Batches -->
+        <section class="bg-light-surface rounded-md border border-light-outline-variant p-gutter-lg flex flex-col gap-gutter-md">
+          <header>
+            <h2 data-design-text-token="title-lg" class="font-headline text-title-lg text-navy">Riwayat Evaluasi Bahan Baku</h2>
+            <p data-design-text-token="body-sm" class="font-body text-body-sm text-light-on-surface-variant">Klasifikasi kualitas batch sisik ikan yang telah diuji di laboratorium</p>
+          </header>
+          <div class="overflow-x-auto rounded border border-light-outline-variant">
+            <table class="w-full text-left border-collapse">
+              <thead class="bg-light-surface-container-low border-b border-light-outline-variant">
+                <tr>
+                  <th scope="col" class="px-gutter-md py-3 font-label text-label-md text-navy">Batch ID</th>
+                  <th scope="col" class="px-gutter-md py-3 font-label text-label-md text-navy">Sumber Bahan</th>
+                  <th scope="col" class="px-gutter-md py-3 font-label text-label-md text-navy">Massa</th>
+                  <th scope="col" class="px-gutter-md py-3 font-label text-label-md text-navy">Kadar Air</th>
+                  <th scope="col" class="px-gutter-md py-3 font-label text-label-md text-navy">Mineral</th>
+                  <th scope="col" class="px-gutter-md py-3 font-label text-label-md text-navy">Abu</th>
+                  <th scope="col" class="px-gutter-md py-3 font-label text-label-md text-navy">Organik</th>
+                  <th scope="col" class="px-gutter-md py-3 font-label text-label-md text-navy">Klasifikasi</th>
+                </tr>
+              </thead>
+              <tbody class="divide-y divide-light-outline-variant bg-light-surface">
+                <tr class="hover:bg-light-surface-container-low">
+                  <td class="px-gutter-md py-3 font-mono text-mono-md text-navy tabular-nums">RM-2026-048</td>
+                  <td class="px-gutter-md py-3 font-body text-body-md">Kakap Merah (Indramayu)</td>
+                  <td class="px-gutter-md py-3 font-mono text-mono-md tabular-nums">24.5 kg</td>
+                  <td class="px-gutter-md py-3 font-mono text-mono-md tabular-nums">8.1%</td>
+                  <td class="px-gutter-md py-3 font-mono text-mono-md tabular-nums">37.4%</td>
+                  <td class="px-gutter-md py-3 font-mono text-mono-md tabular-nums">28.9%</td>
+                  <td class="px-gutter-md py-3 font-mono text-mono-md tabular-nums">54.2%</td>
+                  <td class="px-gutter-md py-3"><span class="inline-flex px-2.5 py-0.5 rounded-full bg-success-container text-on-success-container font-label text-label-sm">Good</span></td>
+                </tr>
+                <tr class="hover:bg-light-surface-container-low">
+                  <td class="px-gutter-md py-3 font-mono text-mono-md text-navy tabular-nums">RM-2026-047</td>
+                  <td class="px-gutter-md py-3 font-body text-body-md">Bandeng (Sidoarjo)</td>
+                  <td class="px-gutter-md py-3 font-mono text-mono-md tabular-nums">19.0 kg</td>
+                  <td class="px-gutter-md py-3 font-mono text-mono-md tabular-nums">12.6%</td>
+                  <td class="px-gutter-md py-3 font-mono text-mono-md tabular-nums">41.8%</td>
+                  <td class="px-gutter-md py-3 font-mono text-mono-md tabular-nums">36.2%</td>
+                  <td class="px-gutter-md py-3 font-mono text-mono-md tabular-nums">46.5%</td>
+                  <td class="px-gutter-md py-3"><span class="inline-flex px-2.5 py-0.5 rounded-full bg-warning-container text-on-warning-container font-label text-label-sm">Moderate</span></td>
+                </tr>
+                <tr class="hover:bg-light-surface-container-low">
+                  <td class="px-gutter-md py-3 font-mono text-mono-md text-navy tabular-nums">RM-2026-046</td>
+                  <td class="px-gutter-md py-3 font-body text-body-md">Nila (Cirata)</td>
+                  <td class="px-gutter-md py-3 font-mono text-mono-md tabular-nums">15.2 kg</td>
+                  <td class="px-gutter-md py-3 font-mono text-mono-md tabular-nums">16.4%</td>
+                  <td class="px-gutter-md py-3 font-mono text-mono-md tabular-nums">46.1%</td>
+                  <td class="px-gutter-md py-3 font-mono text-mono-md tabular-nums">42.8%</td>
+                  <td class="px-gutter-md py-3 font-mono text-mono-md tabular-nums">39.8%</td>
+                  <td class="px-gutter-md py-3"><span class="inline-flex px-2.5 py-0.5 rounded-full bg-light-error-container text-light-on-error-container font-label text-label-sm">Poor</span></td>
+                </tr>
+              </tbody>
+            </table>
+          </div>
+        </section>
+
+      </main>
+    </div>
+  </div>
+
+  <script>
+    function toggleMobileNav() {
+      var drawer = document.getElementById('mobile-nav-drawer');
+      if (drawer) drawer.classList.toggle('hidden');
+    }
+    function loadHighAshSample() {
+      document.getElementById('rm-batch-id').value = 'RM-2026-050';
+      document.getElementById('rm-moisture').value = '14.2';
+      document.getElementById('rm-mineral').value = '44.5';
+      document.getElementById('rm-ash').value = '39.4';
+      document.getElementById('rm-organic').value = '42.0';
+      analyzeRawMaterial();
+    }
+    function analyzeRawMaterial(e) {
+      if (e) e.preventDefault();
+      var id = document.getElementById('rm-batch-id').value || 'RM-BARU';
+      var moisture = parseFloat(document.getElementById('rm-moisture').value) || 0;
+      var ash = parseFloat(document.getElementById('rm-ash').value) || 0;
+      var org = parseFloat(document.getElementById('rm-organic').value) || 0;
+
+      document.getElementById('qa-batch-title').textContent = 'Batch ' + id;
+      document.getElementById('qa-org-val').textContent = org.toFixed(1) + '%';
+      document.getElementById('qa-org-bar').style.width = Math.min(100, org) + '%';
+      document.getElementById('qa-ash-val').textContent = ash.toFixed(1) + '%';
+      document.getElementById('qa-ash-bar').style.width = Math.min(100, ash) + '%';
+      document.getElementById('qa-moist-val').textContent = moisture.toFixed(1) + '%';
+      document.getElementById('qa-moist-bar').style.width = Math.min(100, moisture * 2) + '%';
+
+      var badge = document.getElementById('qa-badge');
+      var pre = document.getElementById('qa-pretreatment');
+      var iss = document.getElementById('qa-issues');
+
+      if (ash <= 32 && moisture <= 10 && org >= 48) {
+        badge.textContent = 'Good';
+        badge.className = 'inline-flex items-center px-3 py-1 rounded-full bg-success-container text-on-success-container font-label text-label-md';
+        pre.textContent = 'Demineralisasi standar dengan HCl 1.0 M selama 4 jam pada suhu ruang, dilanjutkan pengeringan oven 80°C.';
+        iss.textContent = 'Tidak ada kendala signifikan. Kadar air dan abu berada dalam rentang optimal untuk menghasilkan prekursor bio-karbon yang konsisten.';
+      } else if (ash <= 38 && moisture <= 14) {
+        badge.textContent = 'Moderate';
+        badge.className = 'inline-flex items-center px-3 py-1 rounded-full bg-warning-container text-on-warning-container font-label text-label-md';
+        pre.textContent = 'Perpanjang perendaman asam HCl 1.5 M menjadi 6 jam dan tambahkan tahap pengeringan awal 90°C selama 3 jam.';
+        iss.textContent = 'Kadar abu atau air sedikit di atas target. Berpotensi menurunkan rendemen karbonisasi sebesar 3–5% bila demineralisasi kurang tuntas.';
+      } else {
+        badge.textContent = 'Poor';
+        badge.className = 'inline-flex items-center px-3 py-1 rounded-full bg-light-error-container text-light-on-error-container font-label text-label-md';
+        pre.textContent = 'Wajib demineralisasi dua tahap (HCl 2.0 M) dan pencucian ulang bertekanan sebelum karbonisasi.';
+        iss.textContent = 'Risiko tinggi residu mineral Ca-P berlebih dan rendahnya fraksi karbon organik; tidak disarankan langsung masuk ke grafitisasi katalitik.';
+      }
+    }
+  </script>
+
+
+</body></html>

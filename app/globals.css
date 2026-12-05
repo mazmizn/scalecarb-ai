@@ -1,0 +1,80 @@
+@import "tailwindcss";
+
+@theme {
+  --color-navy: #0F2942;
+  --color-on-navy: #FFFFFF;
+  --color-navy-muted: #1E3A5F;
+
+  --color-success: #15803D;
+  --color-on-success: #FFFFFF;
+  --color-success-container: #DCFCE7;
+  --color-on-success-container: #14532D;
+
+  --color-warning: #B45309;
+  --color-on-warning: #FFFFFF;
+  --color-warning-container: #FEF3C7;
+  --color-on-warning-container: #78350F;
+
+  --color-light-primary: #14532D;
+  --color-light-on-primary: #FFFFFF;
+  --color-light-primary-container: #DCFCE7;
+  --color-light-on-primary-container: #00391A;
+
+  --color-light-secondary: #0F2942;
+  --color-light-on-secondary: #FFFFFF;
+  --color-light-secondary-container: #E0ECF8;
+  --color-light-on-secondary-container: #0F2942;
+
+  --color-light-tertiary: #2E6A41;
+  --color-light-on-tertiary: #FFFFFF;
+  --color-light-tertiary-container: #E6F4EA;
+  --color-light-on-tertiary-container: #00210D;
+
+  --color-light-error: #BA1A1A;
+  --color-light-on-error: #FFFFFF;
+  --color-light-error-container: #FFDAD6;
+  --color-on-error-container: #93000A;
+  --color-light-on-error-container: #93000A;
+
+  --color-light-background: #F5F7F5;
+  --color-light-on-background: #111827;
+  --color-light-surface: #FFFFFF;
+  --color-light-surface-dim: #E5E7EB;
+  --color-light-surface-bright: #FFFFFF;
+  --color-light-surface-container-lowest: #FFFFFF;
+  --color-light-surface-container-low: #F8FAF8;
+  --color-light-surface-container: #F1F4F1;
+  --color-light-surface-container-high: #E8ECE8;
+  --color-light-surface-container-highest: #DCE2DC;
+
+  --color-light-on-surface: #111827;
+  --color-light-surface-variant: #E2E8F0;
+  --color-light-on-surface-variant: #475569;
+  --color-light-outline: #64748B;
+  --color-light-outline-variant: #CBD5E1;
+
+  --color-light-inverse-surface: #0F2942;
+  --color-light-inverse-on-surface: #F8FAFC;
+  --color-light-inverse-primary: #86EFAC;
+
+  --font-display: var(--font-space-grotesk), sans-serif;
+  --font-headline: var(--font-space-grotesk), sans-serif;
+  --font-title: var(--font-plus-jakarta), sans-serif;
+  --font-body: var(--font-plus-jakarta), sans-serif;
+  --font-label: var(--font-plus-jakarta), sans-serif;
+  --font-mono: var(--font-space-mono), monospace;
+
+  --spacing-gutter-xs: 4px;
+  --spacing-gutter-sm: 8px;
+  --spacing-gutter-md: 16px;
+  --spacing-gutter-lg: 24px;
+  --spacing-gutter-xl: 32px;
+}
+
+@layer base {
+  body {
+    background-color: var(--color-light-background);
+    color: var(--color-light-on-background);
+    font-family: var(--font-body);
+  }
+}

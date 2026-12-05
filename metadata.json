@@ -1,0 +1,6 @@
+{
+  "name": "SCALECARB AI",
+  "description": "Platform Bio-Carbon Intelligence untuk optimasi proses grafitisasi katalitik, prediksi kualitas material, pemantauan batch, dan ketertelusuran digital anoda bio-karbon berbasis limbah sisik ikan.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
